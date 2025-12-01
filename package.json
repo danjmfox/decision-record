@@ -52,14 +52,14 @@
   "devDependencies": {
     "@commitlint/cli": "^20.1.0",
     "@commitlint/config-conventional": "^20.0.0",
-    "@release-it/conventional-changelog": "^10.0.1",
+    "@release-it/conventional-changelog": "^10.0.2",
     "conventional-commits-parser": "^6.2.1",
-    "@types/node": "^24.10.0",
-    "@vitest/coverage-v8": "^4.0.8",
+    "@types/node": "^24.10.1",
+    "@vitest/coverage-v8": "^4.0.14",
     "commitizen": "^4.3.1",
     "cz-conventional-changelog": "^3.3.0",
     "release-it": "^19.0.6",
-    "tsx": "^4.20.6",
+    "tsx": "^4.21.0",
     "typescript": "^5.9.3",
     "vitest": "^4.0.5"
   },
@@ -75,7 +75,7 @@
   "dependencies": {
     "commander": "^14.0.2",
     "gray-matter": "^4.0.3",
-    "js-yaml": "^4.1.0"
+    "js-yaml": "^4.1.1"
   },
   "overrides": {
     "@conventional-changelog/git-client": "^2.5.1",
